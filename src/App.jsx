@@ -3,7 +3,7 @@ import NoteForm from "./components/NoteForm"
 import ArchiveSection from "./components/ArchiveSection"
 import TrashSection from "./components/TrashSection"
 import NoteModal from "./components/NoteModal"
-import NoteCard from "./components/noteCard"
+import NoteCard from "./components/NoteCard"
 
 
 
